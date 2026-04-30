@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>  
+        <meta charset="UTF-8"/>  
+        <meta name="viewport"content="width=device-width,initial-scale=1.0"/>  
+        <title>DINA —Contact</title>  
+        <link rel="preconnect"href="https://fonts.googleapis.com"> 
+         <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"rel="stylesheet"> 
+         <link rel="stylesheet"href="style.css"> 
+        </head> 
+    <body>  
+        <header>     
+            <nav> 
+                <a href="index.html">Accueil</a> 
+                <a href="apropos.html">ÀPropos</a> 
+                <a href="portfolio.html">Portfolio/CV</a> 
+                <a href="contact.html"class="active">Contact</a> 
+            </nav>
+        </header> 
+        <main class="inner-main"> 
+    <div class="page-headeranimate-indelay-1">
+           <p class="page-tag">Restons en contact</p> 
+           <h1>Me<em>Contacter</em></h1>    
+    </div> 
+    <div class="contact-grid"> 
+    <div class="contact-infoanimate-indelay-2">     
+        <h2>Coordonnées</h2> 
+        <p class="contact-intro">N'hésitez pas à me contacter pour toute opportunité,collaboration ou simplement pour échanger sur nos projets communs.</p> 
+    <div class="contact-items">          
+    <div class="contact-item"> 
+    <div class="contact-icon">✉️</div>            
+    <div> 
+        <span class="contact-label">Email</span>            
+        <a href="mailto:votre.email@exemple.com">guissekoyedina@gmail.com</a>
+    
+    </div> 
+    </div> 
+    <div class="contact-item">            
+    <div class="contact-icon">📍</div> 
+    <div>              
+        <span class="contact-label">Localisation</span>          <span>N'djamena,Tchad</span          </div> </div> <divclass="contact-item"<          <divclass="contact-icon">🎓</div>          
+    <div>              
+        <span class="contact-label">Institution</span>              <span>ENASTIC—L1INFO</span> </div> 
+     </div> 
+    </div>      
+    <div class="social-links"> 
+        <h3>Réseaux Professionnels</h3>          
+    <div class="social-grid">          
+        <a href="https://linkedin.com"target="_blank"class="social-btn">       
+            <svg gwidth="20"height="20"viewBox="002424"fill="currentColor">
+            <pathd="M168a6600166v7h-4v-7a22000-2-222000-22v7h-4v-7a660016-6z"/> 
+                <rectx="2"y="9"width="4"height="12"/>                
+                <circlecx="4"cy="4"r="2"/>             
+            </svg>LinkedIn</a> 
+        <a href="https://github.com"target="_blank"class="social-btn">
+            
+            <svg width="20"height="20"viewBox="002424"fill="currentColor"> 
+                <pathd="M919c-51.5-5-2.5-7-3m146v-3.87a3.373.37000-.94-2.61c3.14-.356.44-1.546.44-7A5.445.44000204.775.075.0700019.911S18.73.65162.48a13.3813.38000-70C6.27.655.0915.091A5.075.0700054.77a5.445.44000-1.53.78c05.423.36.616.447A3.373.37000918.13V22"/></svg> GitHub </a>          <ahref="https://twitter.com"target="_blank"class="social-btn"> ‎             <svgwidth="20"height="20"viewBox="002424"fill="currentColor"> ‎               <pathd="M233a10.910.9001-3.141.534.484.48000-7.863v1A10.6610.6600134s-49513a11.6411.64001-72c9520020-11.5a4.54.5000-.08-.83A7.727.72000233z"/> ‎             </svg> ‎             Twitter/X ‎           </a> ‎         </div> ‎       </div> ‎     
+</div> 
+<div class="contact-form-wrapanimate-indelay-3"> 
+    <h2>Envoyer unMessage</h2>        
+    <form class="contact-form"onsubmit="handleSubmit(event)">          
+<div class="form-row">            
+<div class="form-group">              
+    <label for="nom">Nom complet</label>              
+    <input type="text"id="nom"name="nom"placeholder="Votrenom"required>   
+</div>            
+<div class="form-group">              
+    <label for="email">Email</label> 
+    <input type="email"id="email"name="email"placeholder="votre@email.com"required> 
+</div>          
+</div>          
+<div class="form-group">           
+    <label for="sujet">Sujet</label>            
+    <input type="text"id="sujet"name="sujet"placeholder="Objetdevotremessage"required> </div> 
+<div class="form-group">
+    <label for="message">Message</label>            
+    <text areaid="message"name="message"rows="6"placeholder="Écrivezvotremessageici..."required></text area> </div> 
+         <button type="submit"class="btn-primarybtn-full">Envoyer le message→</button>
+          <div id="form-success"class="form-successhidden"> ✓Message envoyé!Je vous répondrai dans les plus brefs délais.</div> 
+    </form>
+</div> 
+</div> 
+ </main>
+   <footer> 
+        <p>©2026 DINA—Tous droits réservés</p> 
+     <divclass="footer-links"> 
+         <a href="https://linkedin.com"target="_blank">LinkedIn</a> 
+         <a href="https://github.com"target="_blank">GitHub</a> 
+     </div> 
+   </footer> 
+     <script>functionhandleSubmit(e){ e.preventDefault(); document.getElementById('form-success').classList.remove('hidden'); e.target.reset(); setTimeout(()=>{  document.getElementById('form-success').classList.add('hidden');  },5000); }  </script>
+</body> 
+ </html>
